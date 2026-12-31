@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0f5d59">
+  <title>地球科学概论 · 30天练习</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-top">
+        <span class="kicker">Earth Science</span>
+        <span class="pill">30天计划</span>
+      </div>
+      <h1>把复习资料<br>变成每天一点</h1>
+      <p class="hero-sub">填空、选择、判断、名词解释、看图——一天一组，确认后立刻弹出答案。</p>
+      <div class="stats">
+        <div class="stat"><strong id="statDone">0</strong><span>已练题目</span></div>
+        <div class="stat"><strong id="statAccuracy">—</strong><span>自动判分正确率</span></div>
+        <div class="stat"><strong id="statDays">0</strong><span>完成天数</span></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel day-panel">
+        <div class="panel-head">
+          <div>
+            <span class="section-kicker">PLAN</span>
+            <h2>选一天</h2>
+          </div>
+          <button id="todayBtn" type="button">回到今天</button>
+        </div>
+        <div id="dayStrip" class="day-strip" aria-label="选择练习日期"></div>
+      </section>
+
+      <section class="panel day-head" id="dayHead"></section>
+      <section class="panel question-area" id="questionArea"></section>
+
+      <section class="panel notes">
+        <h3>说明</h3>
+        <ul id="notesList"></ul>
+        <p class="reading-note" id="readingNote"></p>
+      </section>
+    </main>
+
+    <footer>地球科学概论复习资料 · 30天练习</footer>
+  </div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-modal-close="1"></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-top">
+        <div>
+          <h3 class="modal-title" id="modalTitle"></h3>
+          <p class="modal-sub" id="modalSub"></p>
+        </div>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-actions">
+        <button class="btn ghost" id="modalStay" type="button">再看一眼</button>
+        <button class="btn primary" id="modalNext" type="button">下一题</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
